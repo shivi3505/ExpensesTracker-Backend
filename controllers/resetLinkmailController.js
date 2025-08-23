@@ -6,7 +6,7 @@ const sendResetlinkMail = async (req,res)=>{
          const {email}=req.body;
 
 const result=await User.findOne({where:{email:email}});
-console.log("Result of user",result);
+
 if (!result){
 
 res.status(404).json({message:'user not found'})
@@ -48,12 +48,12 @@ Click the link below to reset your password:</p>
    `
 });
 
-console.log('Email sent: ', info.response);
+
 
 res.status(200).json({ message: 'Reset password link sent to your email'});
 
 }catch(err){
-    console.log(err);
+   
     res.status(500).json({message:err.message})
 }
    
