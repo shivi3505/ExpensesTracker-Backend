@@ -69,8 +69,8 @@ function generateAccessToken(id) {
     return  jwt.sign({userId:id},process.env.SECRET_TOKEN_KEY)
 }
 
-module.exports={
+.exports={
     signUp,
-    login,
+   module login,
     checkUserIsPremium
 }

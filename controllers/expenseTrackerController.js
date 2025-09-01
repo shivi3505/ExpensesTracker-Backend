@@ -1,7 +1,7 @@
 const { Users,Expenses, DownloadedFile} = require('../models');
 // const Expenses= require('../models/expenses')
 const jwt= require('jsonwebtoken');
-const sequelize = require('../utils/expensesDB');
+// const sequelize = require('../utils/expensesDB');
 const awsS3Service= require('../services/uploadFilesToS3')
 // const transaction= sequelize.transaction();
 const fs = require('fs');

@@ -7,7 +7,7 @@ const expenseRoute= require('./routes/expenseRoute');
 const paymentRoute= require('./routes/paymentRoute');
 const premiumFeatureRoute= require('./routes/premiumFeatureRoute');
 const resertPasswordRoute= require('./routes/resetPasswordRoute');
-const expenseDB= require('./utils/expensesDB');
+//const expenseDB= require('./utils/expensesDB');
 const dotenv= require('dotenv');
 dotenv.config();
 //  const Users= require('./models/users');
